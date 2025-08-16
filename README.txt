@@ -2,7 +2,7 @@
        2025201070_LAB2 ASSIGNMENT
 ====================================
 
-GitHub Repo Link - https://github.com/rockstar-127/2025201070_lab2
+GitHub Repository link- https://github.com/rockstar-127/2025201070_lab2
 
 NOTE - i have written the script to create a database (MovieData) if you don't have any data base which contains the same 
        table provided by the Assignment then please do uncomment it and run on MySQL server for the database creation
